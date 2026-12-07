@@ -49,3 +49,7 @@ Run `npm run check` for linting, a production build and integration tests with a
 This edition is designed for local use. See [SECURITY.md](SECURITY.md) before changing its access model.
 
 Built by [Mostafa Naji](https://github.com/Mostafa-Naji).
+
+## Sample CV
+
+Use the [synthetic sample CV](examples/sample-cv.txt) to try skill extraction and job matching in the local demo.
